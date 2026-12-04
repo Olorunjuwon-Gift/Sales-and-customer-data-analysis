@@ -77,8 +77,8 @@ February is the best month for marketing campaigns. The South region drives the 
 - Validated totals against the original PDF files  
 
 # Folder Structure
-- Excel - Excel cleaning and PivotTables files
-- SQL - SQL query files
+- Excel - Dataset & Project Presentations
+- SQL - SQL Query Files
 - Images - Dashboard pictures
 - README - This file
 

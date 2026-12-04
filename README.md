@@ -84,8 +84,8 @@ February is the best month for marketing campaigns. The South region drives the 
 
 # How To Use
 - Power BI - Open Power BI to view dashboards
-- Excel - open Excel file to see cleaned data and PivotTables
+- Excel - Open Excel file to see cleaned data and PivotTables
 - SQL - Run SQL files in PostgreSQL with the dataset.
 
 # About Me
-I'm a Data Analyst who turns messy data into clear decisions using Excel, SQL and Power BI
+I'm a Data Analyst who turns messy data into clear decisions using Excel, SQL and Power BI.

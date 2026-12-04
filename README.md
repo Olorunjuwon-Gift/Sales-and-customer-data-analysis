@@ -22,10 +22,10 @@ Welcome to my Data Analytics portfolio. This repo contains my projects on Sales 
 
 - Imported cleaned data from Excel into PostgreSQL
 - PostgreSQL - Queried cleaned sales and customer data:
-             - Total Revenue by Region, Year and Month
-             - Top 3 Customers by revenue
-             - Most profitable products & subscription category
-             - Monthly Trends
+- Total Revenue by Region, Year and Month
+- Top 3 Customers by revenue
+- Most profitable products & subscription category
+- Monthly Trends
   
 ## Power BI Dashboards - Subscription & Sales Performance
 Power BI Dashboards built from PDF source data; I cleaned the data, built the visuals, and added key insights for decision making.
@@ -68,8 +68,8 @@ February is peak month with 2.8M revenue| South drives 44% of revenue| Hats & Sh
 **Business Insight:** 
 February is the best month for marketing campaigns. The South region drives the business, while Hat and Shoes are the products to prioritize for restocking.
 
-**Data Source & Cleaning** 
-**Source: 2 PDF files- Subscription Data and Sales Data** 
+# Data Source & Cleaning  
+**Source: 2 PDF files- Customer Data and Sales Data** 
 
 - Loaded PDF data into Power BI 
 - Removed duplicates and blank rows
@@ -86,3 +86,6 @@ February is the best month for marketing campaigns. The South region drives the 
 - Power BI - Open Power BI to view dashboards
 - Excel - open Excel file to see cleaned data and PivotTables
 - SQL - Run SQL files in PostgreSQL with the dataset.
+
+# About Me
+I'm a Data Analyst who turns messy data into clear decisions using Excel, SQL and Power BI

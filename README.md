@@ -1,11 +1,11 @@
 ## Power BI Dashboards - Subscription & Sales Performance
 Power BI Dashboards built from PDF source data; I cleaned the data, built the visuals, and added key insights for decision making.
 
-# Tools Used**
-**.** Power BI Desktop - Cleaning + Dashboards
+# Tools Used
+****.** Power BI Desktop - Cleaning + Dashboards
 **.** PDF files - Original source data
 **.** Excel - Checking and Validation**
-
+**
 # Dashboards
 # 1. Subscription Performance Dashboard
 File: ![Subscription Dashboard](subscription-dashboard.png)
@@ -26,7 +26,7 @@ The Basic plan generates the most revenue but also has the highest cancellation.
 The East region shows strong customer loyalty for the Basic plan with zero cancellations.
 
 ## 2. Sales Performance Dashboard
-File: ![Subscription Dashboard](subscription-dashboard.png)
+File: ![Sales Dashboard](sales-dashboard.png)
 
 **Key Insight:**
 February is peak month with 2.8M revenue| South drives 44% of revenue| Hats & Shoes are top sellers

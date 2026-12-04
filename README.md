@@ -1,11 +1,34 @@
-## Power BI Dashboards - Subscription & Sales Performance
-Power BI Dashboards built from PDF source data; I cleaned the data, built the visuals, and added key insights for decision making.
+### Sales and Customer Data Analytics 
+## Data Analytics Portfolio - Excel, SQL & Power BI
+
+Welcome to my Data Analytics portfolio. This repo contains my projects on Sales and Customer data analysis, using Excel, SQL and PowerBI to clean data, find insights, and build dashboards.
 
 # Tools Used
 
-- Power BI Desktop - Cleaning + Dashboards
+- Power BI Desktop - Data Cleaning + Dashboards Visualization
 - PDF files - Original source data
-- Excel - Checking and Validation
+- Microsoft Excel - Excel formulas + PivotTables for Summary
+- Excel Formulas - SUMIFS, COUNTIFS, AVERAGEIF
+- PostgreSQL - Data querying and analysis
+
+# Excel Work
+
+- Excel - Cleaned PDF data, fixed dates, removed duplicates
+- PivotTables - Summarized revenue by Month, Region, Plan, Category
+- Formulas - SUMIFS, COUNTIFS, AVERAGEIF for revenue
+- Validation - Checked totals in Excel before SQL & Power BI visualization
+
+# SQL WORK
+
+- Imported cleaned data from Excel into PostgreSQL
+- PostgreSQL - Queried cleaned sales and customer data:
+             - Total Revenue by Region, Year and Month
+             - Top 3 Customers by revenue
+             - Most profitable products & subscription category
+             - Monthly Trends
+  
+## Power BI Dashboards - Subscription & Sales Performance
+Power BI Dashboards built from PDF source data; I cleaned the data, built the visuals, and added key insights for decision making.
 
 # Dashboards
 # 1. Subscription Performance Dashboard
@@ -52,3 +75,14 @@ February is the best month for marketing campaigns. The South region drives the 
 - Removed duplicates and blank rows
 - Fixed date formats and revenue / Sales number formats
 - Validated totals against the original PDF files  
+
+# Folder Structure
+- Excel - Excel cleaning and PivotTables files
+- SQL - SQL query files
+- Images - Dashboard pictures
+- README - This file
+
+# How To Use
+- Power BI - Open Power BI to view dashboards
+- Excel - open Excel file to see cleaned data and PivotTables
+- SQL - Run SQL files in PostgreSQL with the dataset.
